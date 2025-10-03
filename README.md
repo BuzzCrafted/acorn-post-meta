@@ -20,7 +20,7 @@ composer require buzzcrafted/acorn-post-meta
 Start by optionally publishing the post-types config:
 
 ```shell
-$ wp acorn vendor:publish --provider="RootsBuzzCrafted\AcornPostMeta\AcornPostMetaServiceProvider"
+$ wp acorn vendor:publish --provider="BuzzCrafted\AcornPostMeta\AcornPostMetaServiceProvider"
 ```
 
 ## Usage
