@@ -6,9 +6,15 @@
   "authors": [
     {
       "name": "BuzzCrafted",
-      "email": "dmiitri.kokorin@gmail.com"
+      "email": "dev@buzzdeveloper.net"
     }
   ],
+  "keywords": ["acorn", "wordpress", "post-meta", "roots"],
+  "homepage": "https://github.com/BuzzCrafted/acorn-post-meta",
+  "support": {
+    "issues": "https://github.com/BuzzCrafted/acorn-post-meta/issues",
+    "source": "https://github.com/BuzzCrafted/acorn-post-meta"
+  },
   "autoload": {
     "psr-4": {
       "BuzzCrafted\\AcornPostMeta\\": "src/"
